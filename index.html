@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BADO Christ Anderson | Cloud, Réseaux & Cybersécurité</title>
+  <meta name="description" content="Portfolio de BADO Christ Anderson : Cloud & Infrastructure, Réseaux et Systèmes, Cybersécurité. Projets AWS, Terraform, Docker et systèmes distribués." />
+  <meta name="theme-color" content="#0b1020" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Barre de progression du scroll -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- ============ NAVIGATION ============ -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#accueil" class="logo">
+        <span class="logo-bracket">&lt;</span>CAB<span class="logo-bracket">/&gt;</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Navigation principale">
+        <a href="#accueil" class="nav-link active">Accueil</a>
+        <a href="#apropos" class="nav-link">À propos</a>
+        <a href="#competences" class="nav-link">Compétences</a>
+        <a href="#projets" class="nav-link">Projets</a>
+        <a href="#certifications" class="nav-link">Certifications</a>
+        <a href="#experiences" class="nav-link">Expériences</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" aria-label="Changer de thème" title="Changer de thème">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+        <button class="icon-btn burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ ① ACCUEIL ============ -->
+    <section class="hero" id="accueil">
+      <canvas id="networkCanvas" aria-hidden="true"></canvas>
+      <div class="hero-glow glow-1"></div>
+      <div class="hero-glow glow-2"></div>
+
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <span class="badge reveal"><span class="dot"></span> Open to work / remote / alternance / opportunités</span>
+
+          <p class="hero-hello reveal">Je suis</p>
+          <h1 class="hero-name reveal">Christ Anderson <span class="gradient-text">BADO</span></h1>
+
+          <h2 class="hero-roles reveal">
+            <span class="prompt">&gt;_</span>
+            <span id="typing"></span><span class="cursor">|</span>
+          </h2>
+
+          <p class="hero-desc reveal">
+            Titulaire d’une licence en ingénierie réseaux et systèmes et actuellement en Master 1 cybersécurité,
+            je porte un intérêt particulier aux infrastructures informatiques dans leur ensemble : réseaux, systèmes, cybersécurité et technologies cloud.
+            Avec pour ambition de construire progressivement mon objectif de carrière vers le <strong>Cloud Engineering</strong>, 
+            je m'intéresse particulièrement à la conception, au déploiement, à l'administration, à l'automatisation et à la sécurisation des infrastructures cloud.
+          </p>
+
+          <div class="hero-cta reveal">
+            <a href="#projets" class="btn btn-primary">
+              <i class="fa-solid fa-diagram-project"></i> Voir mes projets
+            </a>
+            <a href="#contact" class="btn btn-outline">
+              <i class="fa-solid fa-paper-plane"></i> Me contacter
+            </a>
+          </div>
+
+          <div class="hero-social reveal">
+            <a href="https://github.com/BadGhost66" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/VOTRE-PROFIL" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=christanderson2611@gmail.com" target="_blank" rel="noopener" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="terminal">
+            <div class="terminal-bar">
+              <span class="t-dot red"></span><span class="t-dot yellow"></span><span class="t-dot green"></span>
+              <span class="terminal-title">christ@cloud:~</span>
+            </div>
+            <pre class="terminal-body"><code><span class="c-green">$</span> whoami
+              <span class="c-muted">christ-anderson</span>
+              <span class="c-green">$</span> cat profile.yml
+              <span class="c-blue">role</span>: Cloud Engineer
+              <span class="c-blue">focus</span>:
+                - AWS
+                - Terraform (IaC)
+                - Automatisation
+                - Cybersécurité
+              <span class="c-blue">stack</span>: [Linux, Docker, Git, Terraform, Kubernetes]
+
+              <span class="c-green">$</span> terraform apply
+              <span class="c-yellow">Apply complete!</span> 
+              <span class="c-green">$</span> <span class="blink">█</span></code>
+            </pre>
+          </div>
+        </div>
+      </div>
+
+      <a href="#apropos" class="scroll-down" aria-label="Défiler vers le bas"><i class="fa-solid fa-chevron-down"></i></a>
+    </section>
+
+    <!-- ============ ② À PROPOS ============ -->
+    <section class="section" id="apropos">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">01 — À propos</span>
+          <h2 class="section-title">Mon parcours</h2>
+          <p class="section-sub">De l'ingénierie réseaux à la cybersécurité, avec le Cloud comme cap.</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-photo reveal">
+            <div class="photo-frame">
+              <div class="photo-fallback">CA</div>
+              <!-- Ajoutez votre photo dans assets/img/profil.jpg -->
+              <img src="assets/img/profil.jpg" alt="Photo de Christ Anderson" onerror="this.remove()" />
+            </div>
+            <div class="photo-card">
+              <i class="fa-solid fa-cloud"></i>
+              <div><strong>Cloud Engineering</strong><span>Mon objectif professionnel</span></div>
+            </div>
+          </div>
+
+          <div class="about-text">
+            <p class="reveal">
+              Passionné par les infrastructures et la sécurité, j'ai construit mon profil autour d'une base
+              solide en <strong>réseaux et systèmes</strong>, que je complète aujourd'hui par la
+              <strong>cybersécurité</strong> et le <strong>Cloud</strong>.
+            </p>
+
+            <div class="timeline">
+              <div class="tl-item reveal">
+                <div class="tl-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                <div class="tl-body">
+                  <h3>Formation académique — Master 1 cybersécurité</h3>
+                  <p>- Établissement : École Supérieure d'Informatique (ESI)<br>
+                    - Université : Université Nazi Boni<br>
+                    - Niveau : Master 1<br>
+                    - Période : 2026 – En cours<br>
+                    - Localisation : Bobo-Dioulasso, Burkina Faso.
+                  </p>
+                </div>
+              </div>
+              <div class="tl-item reveal">
+                <div class="tl-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                <div class="tl-body">
+                  <h3>Formation académique — Licence en ingénierie réseaux et systèmes</h3>
+                  <p>- Établissement : École Supérieure d'Informatique (ESI)<br>
+                    - Université : Université Nazi Boni<br>
+                    - Diplôme obtenu<br>
+                    - Période : 2023-2024 à 2025-2026<br>
+                    - Localisation : Bobo-Dioulasso, Burkina Faso.
+                  </p>
+                </div>
+              </div>
+              <div class="tl-item reveal">
+                <div class="tl-icon"><i class="fa-solid fa-cloud-arrow-up"></i></div>
+                <div class="tl-body">
+                  <h3>Formation autodidacte — Cloud Engineering</h3>
+                  <p>En complément de mon parcours académique, je développe continuellement mes compétences en Cloud Engineering à travers 
+                    l'autoformation, la pratique, les certifications et la réalisation de projets techniques.<br>
+                    AWS, Infrastructure as Code, automatisation et haute disponibilité.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="interests reveal">
+              <h3>Domaines d'intérêt</h3>
+              <div class="chips">
+                <span class="chip"><i class="fa-brands fa-aws"></i> Cloud AWS</span>
+                <span class="chip"><i class="fa-solid fa-code-branch"></i> Infrastructure as Code</span>
+                <span class="chip"><i class="fa-solid fa-shield-halved"></i> Cybersécurité</span>
+                <span class="chip"><i class="fa-solid fa-network-wired"></i> Réseaux</span>
+                <span class="chip"><i class="fa-solid fa-gears"></i> Automatisation / DevOps</span>
+                <span class="chip"><i class="fa-solid fa-server"></i> Haute disponibilité</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="stats">
+          <div class="stat reveal"><span class="stat-num">∞</span><span class="stat-label">Curiosité active</span></div> 
+          <div class="stat reveal"><span class="stat-num">0</span><span class="stat-label">Toujours en mode Build & Learn</span></div>
+          <div class="stat reveal"><span class="stat-num">⚡</span><span class="stat-label">Nouvelle techno = nouveau terrain de jeu</span></div>
+          <div class="stat reveal"><span class="stat-num">🚀</span><span class="stat-label">Aucune limite</span></div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ③ COMPÉTENCES ============ -->
+    <section class="section section-alt" id="competences">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">02 — Compétences</span>
+          <h2 class="section-title">Compétences techniques</h2>
+        </div>
+
+        <div class="skills-grid">
+
+          <article class="skill-card reveal">
+            <div class="skill-icon"><i class="fa-brands fa-aws"></i></div>
+            <h3>Cloud AWS</h3>
+            <div class="chips">
+              <span class="chip">S3</span>
+              <span class="chip">EC2</span>
+              <span class="chip">VPC</span>
+              <span class="chip">Security Groups</span>
+              <span class="chip">ECS / EKS / AWS Fargate</span>
+              <span class="chip">EBS</span>
+              <span class="chip">Lambda</span>
+              <span class="chip">EFS</span>
+              <span class="chip">IAM</span>
+              <span class="chip">ACM</span>
+              <span class="chip">Cloudwatch</span>
+              <span class="chip">[...]</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-icon"><i class="fa-solid fa-cubes"></i></div>
+            <h3>Infrastructure as Code</h3>
+            <div class="chips">
+              <span class="chip">Terraform</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-icon"><i class="fa-brands fa-linux"></i></div>
+            <h3>Systèmes</h3>
+            <div class="chips">
+              <span class="chip">Linux</span>
+              <span class="chip chip-soft">Windows</span>
+            </div>
+          </article>
+
+          <article class="skill-card skill-wide reveal">
+            <div class="skill-icon"><i class="fa-solid fa-network-wired"></i></div>
+            <h3>Réseaux</h3>
+            <div class="chips">
+              <span class="chip">TCP/IP</span>
+              <span class="chip">Routage</span>
+              <span class="chip">VLAN</span>
+              <span class="chip">NAT</span>
+              <span class="chip">DNS / DHCP</span>
+              <span class="chip">Pare-feu</span>
+              <span class="chip">Virtualisation</span>
+              <span class="chip">[...]</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-icon"><i class="fa-brands fa-docker"></i></div>
+            <h3>Conteneurisation</h3>
+            <div class="chips">
+              <span class="chip">Docker</span>
+              <span class="chip">Docker Compose</span>
+              <span class="chip">Kubernetes</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-icon"><i class="fa-brands fa-git-alt"></i></div>
+            <h3>Automatisation</h3>
+            <div class="chips">
+              <span class="chip">Git</span>
+              <span class="chip">GitHub</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-icon"><i class="fa-solid fa-code"></i></div>
+            <h3>Développement</h3>
+            <div class="chips">
+              <span class="chip">HTML</span>
+              <span class="chip">CSS</span>
+              <span class="chip">JavaScript</span>
+              <span class="chip">Scripting</span>
+              <span class="chip chip-soft">Python</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+            <h3>Maintenance informatique</h3>
+            <div class="chips">
+              <span class="chip">Installation OS, Antivirus</span>
+              <span class="chip chip-soft">Diagnostic matériel et logiciel, Mise a jour</span>
+              <span class="chip chip-soft">[...]</span>
+            </div>
+          </article>
+
+          <article class="skill-card skill-wide reveal">
+            <div class="skill-icon"><i class="fa-solid fa-diagram-project"></i></div>
+            <h3>Systèmes distribués</h3>
+            <div class="chips">
+              <span class="chip">Clustering</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ④ PROJETS ============ -->
+    <section class="section" id="projets">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">03 — Projets</span>
+          <h2 class="section-title">Mes projets</h2>
+          <p class="section-sub">Je privilégie une approche concrète: chaque notion apprise est mise en pratique dans un projet déployé et documenté sur GitHub.</p>
+        </div>
+
+        <div class="filters reveal" role="tablist" aria-label="Filtrer les projets">
+          <button class="filter active" data-filter="all">Tous</button>
+          <button class="filter" data-filter="cloud">Cloud &amp; AWS</button>
+          <button class="filter" data-filter="iac">Infrastructure as Code</button>
+          <button class="filter" data-filter="systemes">Systèmes &amp; distribué</button>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+
+          <!-- ===== Cloud & AWS ===== -->
+          <article class="project-card reveal" data-category="cloud">
+            <div class="project-thumb thumb-cloud">
+              <i class="fa-brands fa-aws"></i>
+              <img src="assets/img/flask-mysql-aws.png" alt="Capture du projet Flask MySQL CRUD" loading="lazy" onerror="this.remove()" />
+              <span class="project-cat">Cloud &amp; AWS</span>
+            </div>
+            <div class="project-body">
+              <h3>Flask MySQL CRUD — Déploiement manuel</h3>
+              <p>Application web CRUD (Flask + MySQL) déployée manuellement sur AWS : création de l'infrastructure, configuration du serveur et mise en ligne de l'application.</p>
+              <div class="tags"><span>AWS</span><span>Flask</span><span>MySQL</span><span>Linux</span></div>
+              <a class="btn btn-small" href="https://github.com/VOTRE-PSEUDO/flask-mysql-crud-aws" target="_blank" rel="noopener">Voir le projet <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="cloud">
+            <div class="project-thumb thumb-cloud">
+              <i class="fa-solid fa-cart-shopping"></i>
+              <img src="assets/img/prestashop-aws.png" alt="Capture du projet PrestaShop sur AWS" loading="lazy" onerror="this.remove()" />
+              <span class="project-cat">Cloud &amp; AWS</span>
+            </div>
+            <div class="project-body">
+              <h3>PrestaShop — Déploiement manuel</h3>
+              <p>Mise en place d'une boutique e-commerce PrestaShop sur AWS : serveur web, base de données et configuration complète réalisés manuellement.</p>
+              <div class="tags"><span>AWS</span><span>PrestaShop</span><span>MySQL</span><span>Linux</span></div>
+              <a class="btn btn-small" href="https://github.com/VOTRE-PSEUDO/prestashop-aws" target="_blank" rel="noopener">Voir le projet <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="cloud">
+            <div class="project-thumb thumb-cloud">
+              <i class="fa-solid fa-bell"></i>
+              <img src="assets/img/signalops.png" alt="Capture du projet SignalOps" loading="lazy" onerror="this.remove()" />
+              <span class="project-cat">Cloud &amp; AWS</span>
+            </div>
+            <div class="project-body">
+              <h3>SignalOps — Auto-remédiation</h3>
+              <p>Détection automatique d'incidents et remédiation sans intervention humaine sur AWS, pour réduire le temps d'indisponibilité.</p>
+              <div class="tags"><span>AWS</span><span>Automatisation</span><span>Monitoring</span></div>
+              <a class="btn btn-small" href="https://github.com/VOTRE-PSEUDO/signalops" target="_blank" rel="noopener">Voir le projet <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </article>
+
+          <!-- ===== Infrastructure as Code ===== -->
+          <article class="project-card reveal" data-category="iac">
+            <div class="project-thumb thumb-iac">
+              <i class="fa-solid fa-cubes"></i>
+              <img src="assets/img/flask-terraform.png" alt="Capture du projet Flask avec Terraform" loading="lazy" onerror="this.remove()" />
+              <span class="project-cat">Infrastructure as Code</span>
+            </div>
+            <div class="project-body">
+              <h3>Flask avec Terraform</h3>
+              <p>Infrastructure AWS décrite en code avec Terraform pour déployer l'application Flask de façon reproductible, versionnée et automatisée.</p>
+              <div class="tags"><span>Terraform</span><span>AWS</span><span>Flask</span><span>IaC</span></div>
+              <a class="btn btn-small" href="https://github.com/VOTRE-PSEUDO/flask-terraform" target="_blank" rel="noopener">Voir le projet <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="iac">
+            <div class="project-thumb thumb-iac">
+              <i class="fa-solid fa-code-branch"></i>
+              <img src="assets/img/prestashop-terraform.png" alt="Capture du projet PrestaShop avec Terraform" loading="lazy" onerror="this.remove()" />
+              <span class="project-cat">Infrastructure as Code</span>
+            </div>
+            <div class="project-body">
+              <h3>PrestaShop avec Terraform</h3>
+              <p>Automatisation du déploiement de PrestaShop sur AWS grâce à Terraform : de la création des ressources à la mise en service.</p>
+              <div class="tags"><span>Terraform</span><span>AWS</span><span>PrestaShop</span><span>IaC</span></div>
+              <a class="btn btn-small" href="https://github.com/VOTRE-PSEUDO/prestashop-terraform" target="_blank" rel="noopener">Voir le projet <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </article>
+
+          <!-- ===== Systèmes & distribué ===== -->
+          <article class="project-card reveal" data-category="systemes">
+            <div class="project-thumb thumb-sys">
+              <i class="fa-solid fa-server"></i>
+              <img src="assets/img/nextcloud-distribue.png" alt="Architecture Nextcloud distribuée" loading="lazy" onerror="this.remove()" />
+              <span class="project-cat">Systèmes &amp; distribué</span>
+            </div>
+            <div class="project-body">
+              <h3>Architecture Nextcloud distribuée</h3>
+              <p>Plateforme Nextcloud hautement disponible : IP virtuelle avec Keepalived, stockage répliqué avec GlusterFS et base de données en cluster MySQL InnoDB.</p>
+              <div class="tags"><span>Nextcloud</span><span>Keepalived</span><span>GlusterFS</span><span>InnoDB Cluster</span></div>
+              <a class="btn btn-small" href="https://github.com/VOTRE-PSEUDO/nextcloud-distribue" target="_blank" rel="noopener">Voir le projet <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="systemes">
+            <div class="project-thumb thumb-sys">
+              <i class="fa-brands fa-ubuntu"></i>
+              <img src="assets/img/flask-ubuntu.png" alt="Capture du déploiement Flask sur Ubuntu" loading="lazy" onerror="this.remove()" />
+              <span class="project-cat">Systèmes &amp; distribué</span>
+            </div>
+            <div class="project-body">
+              <h3>Déploiement local de Flask sur Ubuntu</h3>
+              <p>Installation, configuration et mise en production locale d'une application Flask sur un serveur Ubuntu.</p>
+              <div class="tags"><span>Ubuntu</span><span>Linux</span><span>Flask</span><span>Python</span></div>
+              <a class="btn btn-small" href="https://github.com/VOTRE-PSEUDO/flask-ubuntu" target="_blank" rel="noopener">Voir le projet <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </article>
+
+        </div>
+
+        <div class="projects-more reveal">
+          <a class="btn btn-outline" href="https://github.com/VOTRE-PSEUDO" target="_blank" rel="noopener">
+            <i class="fa-brands fa-github"></i> Voir tous mes dépôts GitHub
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ⑤ CERTIFICATIONS ============ -->
+    <section class="section section-alt" id="certifications">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">04 — Certifications</span>
+          <h2 class="section-title">Certifications &amp; Autres formations</h2>
+          <p class="section-sub">Mes certifications et formations transversales.</p>
+        </div>
+
+        <div class="cert-grid">
+
+          <!-- 1. AWS Solutions Architect Associate  -->
+          <article class="cert-card reveal">
+            <div class="cert-icon"><i class="fa-brands fa-aws"></i></div>
+            <div>
+              <h3>AWS Certified Solutions Architect – Associate</h3>
+              <p class="cert-org">Amazon Web Services</p>
+              <span class="cert-date">Certifié</span>
+              <div class="cert-actions">
+                <a href="assets/docs/AWS_CSA.pdf" target="_blank" rel="noopener" class="cert-link">
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i> Voir la certification
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="cert-card reveal">
+            <div class="cert-icon"><i class="fa-solid fa-user-shield"></i></div>
+            <div>
+              <h3> AWS Certified cloud Practitioner</h3>
+              <p class="cert-org">Amazon Web Services</p>
+              <span class="cert-date">Certifié</span>
+              <div class="cert-actions">
+                <a href="assets/docs/AWS_CCP.pdf" target="_blank" rel="noopener" class="cert-link">
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i> Voir la certification
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="cert-card reveal">
+            <div class="cert-icon"><i class="fa-solid fa-network-wired"></i></div>
+            <div>
+              <h3>Technicien Career Path</h3>
+              <p class="cert-org">Cisco Networking Academy (NetAcad)</p>
+              <span class="cert-date">Formation suivie</span>
+              <a href="assets/docs/cisco_technician_Path.pdf" target="_blank" rel="noopener" class="cert-link">
+                <i class="fa-solid fa-file-pdf"></i> Voir le certificat
+              </a>
+            </div>
+          </article>
+
+          <article class="cert-card reveal">
+            <div class="cert-icon"><i class="fa-solid fa-certificate"></i></div>
+            <div>
+              <h3>Maintenance Informatique</h3>
+              <p class="cert-org">Powertech (entreprise locale)</p>
+              <span class="cert-date">Formation suivie</span>
+              <a href="assets/docs/attestation_maintenance.pdf" target="_blank" rel="noopener" class="cert-link">
+                <i class="fa-solid fa-file-pdf"></i> Voir l'attestation
+              </a>
+            </div>
+          </article>
+
+          <article class="cert-card reveal">
+            <div class="cert-icon"><i class="fa-solid fa-certificate"></i></div>
+            <div>
+              <h3>Formation en Anglais</h3>
+              <p class="cert-org">Inkuba Academy — Bobo-Dioulasso<</p>
+              <span class="cert-date">Formation suivie</span>
+              <a href="assets/docs/inkuba.pdf" target="_blank" rel="noopener" class="cert-link">
+                <i class="fa-solid fa-file-pdf"></i> Voir l'attestation
+              </a>
+            </div>
+          </article>
+        </div>
+
+
+
+        <!-- Bouton pour ouvrir la galerie de badges -->
+        <div class="badges-cta reveal">
+          <button class="btn btn-outline" id="openBadges">
+            <i class="fa-solid fa-award"></i> Voir mes badges
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MODALE BADGES ============ -->
+    <div class="badges-modal" id="badgesModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="badgesTitle">
+      <div class="badges-modal-overlay" data-close></div>
+      <div class="badges-modal-content">
+        <button class="badges-modal-close" id="closeBadges" aria-label="Fermer">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+        <h3 class="badges-modal-title" id="badgesTitle">Mes badges</h3>
+        <p class="badges-modal-sub">Cliquez sur un badge pour voir la certification officielle.</p>
+
+        <div class="badges-grid">
+          <a href="https://www.credly.com/badges/f64b8b91-6f47-44ae-919a-a151201d3d68/public_url" target="_blank" rel="noopener" class="badge-item">
+            <img src="assets/images/aws-cloud-practitioner.png" alt="AWS Certified Cloud Practitioner" loading="lazy" />
+            <span>AWS Cloud Practitioner</span>
+          </a>
+          <a href="https://www.credly.com/badges/0937af3d-3b59-42b6-8b0b-26763bcd533c/public_url" target="_blank" rel="noopener" class="badge-item">
+            <img src="assets/images/aws-saa.png" alt="AWS Solutions Architect Associate" loading="lazy" />
+            <span>AWS Solutions Architect – Associate</span>
+          </a>
+          <a href="https://www.credly.com/badges/450dadf0-633b-445b-8956-69c07da8526d/public_url" target="_blank" rel="noopener" class="badge-item">
+            <img src="assets/images/cisco-netacad.png" alt="Cisco NetAcad Career Path" loading="lazy" />
+            <span>Cisco NetAcad</span>
+          </a>
+          <!-- Ajoute d'autres badges ici en dupliquant un <a class="badge-item">…</a> -->
+        </div>
+      </div>
+    </div>
+
+    <!-- ============ ⑤ EXPÉRIENCES PROFESSIONNELLES ============ -->
+    <section class="section" id="experiences">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">05 — Expériences</span>
+          <h2 class="section-title">Expériences professionnelles</h2>
+          <p class="section-sub">Mes expériences sur le terrain, entre maintenance, vente et support informatique.</p>
+        </div>
+
+        <div class="timeline exp-timeline">
+          <!-- Expérience 1 -->
+          <div class="tl-item reveal">
+            <div class="tl-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+            <div class="tl-body">
+              <h3>Technicien informatique <span class="exp-company">— Powertech</span></h3>
+              <p>
+                Expérience réalisée au sein de <strong>Powertech</strong>, entreprise locale spécialisée dans le matériel informatique.
+                Mes missions couvraient la <strong>vente d'ordinateurs portables</strong>, la <strong>maintenance matérielle</strong> 
+                (diagnostic, remplacement de composants, montage) et la <strong>maintenance logicielle</strong> 
+                (installation de systèmes, antivirus, mise à jour, optimisation et dépannage).
+              </p>
+              <span class="cert-date">Expérience professionnelle</span>
+            </div>
+          </div>
+
+          <!-- 
+          💡 POUR AJOUTER UNE AUTRE EXPÉRIENCE :
+          Dupliquez le bloc <div class="tl-item reveal">...</div> ci-dessus 
+          et modifiez le titre, l'entreprise, la description et le badge.
+          -->
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ⑥ CONTACT ============ -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">06 — Contact</span>
+          <h2 class="section-title">Travaillons ensemble</h2>
+          <p class="section-sub">Une opportunité, un projet, une question ? Écrivez-moi.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <a class="contact-item" href="https://mail.google.com/mail/?view=cm&fs=1&to=christanderson2611@gmail.com" target="_blank" rel="noopener">
+              <span class="ci-icon"><i class="fa-solid fa-envelope"></i></span>
+              <span><small>Email</small>christanderson2611@gmail.com</span>
+            </a>
+            <a class="contact-item" href="https://www.linkedin.com/in/BadGhost66" target="_blank" rel="noopener">
+              <span class="ci-icon"><i class="fa-brands fa-linkedin-in"></i></span>
+              <span><small>LinkedIn</small>linkedin.com/in/christanderson2611@gmail.com</span>
+            </a>
+            <a class="contact-item" href="https://github.com/BadGhost66" target="_blank" rel="noopener">
+              <span class="ci-icon"><i class="fa-brands fa-github"></i></span>
+              <span><small>GitHub</small>github.com/BadGhost66</span>
+            </a>
+            <a class="contact-item" href="tel:+22667504751">
+              <span class="ci-icon"><i class="fa-solid fa-phone"></i></span>
+              <span><small>Téléphone</small>+226 67-50-47-51</span>
+            </a>
+            <div class="contact-item">
+              <span class="ci-icon"><i class="fa-solid fa-location-dot"></i></span>
+              <span><small>Localisation</small>Bobo-Dioulasso, Burkina Faso</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="ci-icon"><i class="fa-solid fa-language"></i></span>
+            <span>
+              <small>Langues</small>
+              Français (courant) · Anglais (B1+) · Mooré (courant)
+            </span>
+          </div>
+
+          <form class="contact-form reveal" id="contactForm" novalidate>
+            <div class="field">
+              <label for="name">Nom</label>
+              <input type="text" id="name" name="name" placeholder="Votre nom" required />
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="vous@exemple.com" required />
+            </div>
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Votre message..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary"><i class="fa-solid fa-paper-plane"></i> Envoyer le message</button>
+            <p class="form-status" id="formStatus" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Christ Anderson. Tous droits réservés.</p>
+      <div class="footer-social">
+        <a href="https://github.com/BadGhost66" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/Mon_linkdin" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <button class="to-top" id="toTop" aria-label="Retour en haut"><i class="fa-solid fa-arrow-up"></i></button>
+
+  <script src="script.js"></script>
+</body>
+</html>
